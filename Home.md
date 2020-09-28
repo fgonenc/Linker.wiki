@@ -6,7 +6,7 @@ a personal free URL Link manager. Ingredients: C# NET Core, SQLite etc.
 
 Source Code:
 
-<code>
+`
 using System;
 using System.Data;
 using System.Drawing;
@@ -388,5 +388,5 @@ namespace Linker
         }
     }
 }
-</code>
+`
 
